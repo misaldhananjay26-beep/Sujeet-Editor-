@@ -1,0 +1,6 @@
+{
+  "name": "Sujeet Editor Portfolio",
+  "description": "Professional freelancer portfolio for video editing, photo retouching, and AI creative solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
